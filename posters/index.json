@@ -1,6 +1,14 @@
 {
   "posters": [
     {
+      "id": "lebenszyklus-der-sterne",
+      "title": "Der Lebenszyklus der Sterne",
+      "prompt": "Eine Infografik über den Lebenssklus und die verschiedenen Arten und Lebensstadien von Sternen",
+      "image": "/poster-assets/lebenszyklus-der-sterne/poster.png",
+      "createdAt": "2026-12-12T18:07:56.906Z",
+      "language": "de-DE"
+    },
+    {
       "id": "ritter-muelleimer-selbstlesendes-poster",
       "title": "Ritter Mülleimer",
       "prompt": "Verwandle das vorhandene Poster /Users/jona/Downloads/B51D7179-1C20-4C74-AFFE-A171AA0582ED.png in ein selbstlesendes Poster.",

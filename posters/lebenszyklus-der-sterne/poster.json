@@ -1,0 +1,64 @@
+{
+  "id": "lebenszyklus-der-sterne",
+  "title": "Der Lebenszyklus der Sterne",
+  "prompt": "Eine Infografik über den Lebenssklus und die verschiedenen Arten und Lebensstadien von Sternen",
+  "image": "/poster-assets/lebenszyklus-der-sterne/poster.png",
+  "createdAt": "2026-12-12T18:07:56.906Z",
+  "language": "de-DE",
+  "sections": [
+    {
+      "id": "ueberblick",
+      "label": "Der Lebenszyklus der Sterne",
+      "text": "Die Masse eines Sterns prägt seinen Lebensweg. Sie beeinflusst, wie lange er leuchtet, welche Stadien er durchläuft und was am Ende von ihm übrig bleibt.",
+      "x": 0,
+      "y": 0,
+      "width": 100,
+      "height": 8.719
+    },
+    {
+      "id": "sterngeburt",
+      "label": "Sterngeburt",
+      "text": "Ein Stern entsteht in einer Wolke aus Gas und Staub. Die Schwerkraft zieht einen Teil der Wolke zusammen. In ihrer Mitte bildet sich ein Protostern, der weiter Materie aufnimmt.",
+      "x": 0.948,
+      "y": 8.987,
+      "width": 98.104,
+      "height": 12.475
+    },
+    {
+      "id": "hauptreihe",
+      "label": "Hauptreihe",
+      "text": "Sobald im Kern dauerhaft Wasserstoff zu Helium verschmilzt, ist der Stern auf der Hauptreihe angekommen. Bei dieser Kernfusion wird Energie frei, die der Stern als Licht und Wärme abgibt.",
+      "x": 0.948,
+      "y": 22.267,
+      "width": 98.104,
+      "height": 9.323
+    },
+    {
+      "id": "sonnenaehnliche-sterne",
+      "label": "Sonnenähnliche Sterne",
+      "text": "Ein Stern wie unsere Sonne bläht sich gegen Ende seines Lebens zu einem Roten Riesen auf. Später stößt er seine äußeren Schichten ab. Das Gas kann als planetarischer Nebel leuchten. Der freigelegte Kern bleibt als Weißer Zwerg zurück und kühlt langsam ab.",
+      "x": 0.948,
+      "y": 32.327,
+      "width": 43.223,
+      "height": 43.058
+    },
+    {
+      "id": "massereiche-sterne",
+      "label": "Massereiche Sterne",
+      "text": "Ein massereicher Stern kann sich zu einem Roten Überriesen entwickeln. Wenn sein Kern in sich zusammenstürzt, können die äußeren Schichten bei einer Supernova ins All geschleudert werden. Je nach Masse des kollabierenden Kerns kann ein Neutronenstern oder ein Schwarzes Loch zurückbleiben.",
+      "x": 45.308,
+      "y": 32.327,
+      "width": 53.744,
+      "height": 43.058
+    },
+    {
+      "id": "sternfarben",
+      "label": "Sternfarben in der Hauptreihe",
+      "text": "Die Farbe eines Hauptreihensterns verrät etwas über seine Oberflächentemperatur. Rote Sterne sind vergleichsweise kühl, gelbe Sterne liegen dazwischen und blaue Sterne haben besonders heiße Oberflächen.",
+      "x": 0.948,
+      "y": 76.258,
+      "width": 98.104,
+      "height": 21.328
+    }
+  ]
+}
