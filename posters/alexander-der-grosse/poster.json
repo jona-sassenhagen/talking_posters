@@ -1,0 +1,52 @@
+{
+  "id": "alexander-der-grosse",
+  "title": "Alexander der Große",
+  "prompt": "Eine Infografik über das Leben und die Eroberungszüge Alexanders (des Großen)",
+  "image": "/poster-assets/alexander-der-grosse/poster.png",
+  "createdAt": "2026-12-13T10:25:42Z",
+  "language": "de-DE",
+  "sections": [
+    {
+      "id": "ueberblick",
+      "label": "Alexander der Große – Leben und Eroberungszüge",
+      "text": "Alexander der Große lebte von dreihundertsechsundfünfzig bis dreihundertdreiundzwanzig vor Christus. Er wuchs in Makedonien auf. Als König führte er sein Heer bis nach Ägypten und bis in den Punjab.",
+      "x": 0, "y": 0, "width": 100, "height": 23.8
+    },
+    {
+      "id": "pella",
+      "label": "Ein Prinz in Pella",
+      "text": "Alexander kam im Jahr dreihundertsechsundfünfzig vor Christus in Pella zur Welt. Als Jugendlicher hatte er den griechischen Philosophen Aristoteles als Lehrer. Als sein Vater starb, wurde Alexander König von Makedonien. Das war im Jahr dreihundertsechsunddreißig vor Christus. Alexander war gerade zwanzig Jahre alt.",
+      "x": 0.6, "y": 24.5, "width": 48.8, "height": 25.7
+    },
+    {
+      "id": "hellespont-und-issos",
+      "label": "Aufbruch nach Asien",
+      "text": "Im Jahr dreihundertvierunddreißig vor Christus setzte Alexander mit seinem Heer über den Hellespont. Diese Meerenge trennt Europa von Kleinasien. Ein Jahr später traf er bei Issos auf den persischen König Dareios den Dritten. Alexander gewann die Schlacht.",
+      "x": 50.6, "y": 24.5, "width": 48.8, "height": 25.7
+    },
+    {
+      "id": "alexandria",
+      "label": "Eine Stadt am Meer",
+      "text": "Im Jahr dreihundertzweiunddreißig vor Christus eroberte Alexander nach langer Belagerung die Hafenstadt Tyros. Dann zog er an der Küste entlang nach Ägypten. Im folgenden Jahr gründete er am westlichen Rand des Nildeltas eine Stadt, die seinen Namen trägt. Sie heißt Alexandria und liegt direkt am Mittelmeer.",
+      "x": 0.6, "y": 51, "width": 48.8, "height": 24.2
+    },
+    {
+      "id": "gaugamela",
+      "label": "Sieg bei Gaugamela",
+      "text": "Bei Gaugamela traf Alexander im Jahr dreihunderteinunddreißig vor Christus erneut auf den persischen König Dareios. Dareios verlor die entscheidende Schlacht und floh. Alexander zog anschließend in Babylon ein, eine der großen Städte des Perserreichs.",
+      "x": 50.6, "y": 51, "width": 48.8, "height": 24.2
+    },
+    {
+      "id": "hyphasis",
+      "label": "Umkehr am Hyphasis",
+      "text": "Im Jahr dreihundertsechsundzwanzig vor Christus erreichte Alexanders Heer den Fluss Hyphasis im Punjab. Alexander wollte noch weiter nach Osten ziehen. Doch nach Jahren auf dem Feldzug waren seine Soldaten erschöpft und weigerten sich weiterzumarschieren. Am Hyphasis musste Alexander umkehren.",
+      "x": 0.6, "y": 76, "width": 48.8, "height": 23.6
+    },
+    {
+      "id": "babylon",
+      "label": "Tod in Babylon",
+      "text": "Alexander kehrte nach Babylon zurück. Dort starb er im Jahr dreihundertdreiundzwanzig vor Christus, mit nur zweiunddreißig Jahren. Seine Feldherren kämpften darum, wer nach ihm herrschen sollte. Aus seinem Reich gingen mehrere Königreiche hervor.",
+      "x": 50.6, "y": 76, "width": 48.8, "height": 23.6
+    }
+  ]
+}

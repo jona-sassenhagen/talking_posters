@@ -1,6 +1,14 @@
 {
   "posters": [
     {
+      "id": "alexander-der-grosse",
+      "title": "Alexander der Große",
+      "prompt": "Eine Infografik über das Leben und die Eroberungszüge Alexanders (des Großen)",
+      "image": "/poster-assets/alexander-der-grosse/poster.png",
+      "createdAt": "2026-12-13T10:25:42Z",
+      "language": "de-DE"
+    },
+    {
       "id": "lebenszyklus-der-sterne",
       "title": "Der Lebenszyklus der Sterne",
       "prompt": "Eine Infografik über den Lebenssklus und die verschiedenen Arten und Lebensstadien von Sternen",
