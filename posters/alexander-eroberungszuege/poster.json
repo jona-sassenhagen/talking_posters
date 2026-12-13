@@ -1,0 +1,73 @@
+{
+  "id": "alexander-eroberungszuege",
+  "title": "Alexander der Große II – Vom Hellespont bis zum Punjab",
+  "prompt": "Die Eroberungszüge Alexanders des Großen vom Hellespont bis zum Punjab",
+  "image": "/poster-assets/alexander-eroberungszuege/poster.png",
+  "createdAt": "2026-12-13T10:36:20Z",
+  "language": "de-DE",
+  "sections": [
+    {
+      "id": "ueberblick",
+      "label": "Vom Hellespont bis zum Punjab",
+      "text": "Der Hellespont ist die Meerenge zwischen Europa und Kleinasien. Hier begann Alexanders Feldzug gegen das Perserreich. Über Ägypten, Mesopotamien und die Berge Zentralasiens gelangte er bis in den Punjab im Süden Asiens. Dort erreichte sein Vormarsch seine östliche Grenze.",
+      "x": 0,
+      "y": 0,
+      "width": 100,
+      "height": 23.273
+    },
+    {
+      "id": "granikos",
+      "label": "Der Aufbruch",
+      "text": "Im Frühjahr dreihundertvierunddreißig vor Christus überquerte Alexander mit seinem Heer den Hellespont. Am Fluss Granikos traf er auf das Heer persischer Statthalter. Mit seinem ersten großen Sieg in Kleinasien öffnete sich ihm der Weg zu den Städten an der Küste.",
+      "x": 0,
+      "y": 23.541,
+      "width": 49.8,
+      "height": 23.676
+    },
+    {
+      "id": "issos-und-tyros",
+      "label": "Issos und Tyros",
+      "text": "Bei Issos besiegte Alexander im Jahr dreihundertdreiunddreißig vor Christus den persischen Großkönig Dareios den Dritten. Anschließend zog Alexander an der Mittelmeerküste nach Süden. Die Hafenstadt Tyros hielt seinem Heer monatelang stand. Als sie im folgenden Jahr fiel, wurden viele Einwohner getötet oder versklavt.",
+      "x": 50.2,
+      "y": 23.541,
+      "width": 49.8,
+      "height": 23.676
+    },
+    {
+      "id": "alexandria",
+      "label": "Ägypten",
+      "text": "Von der Küste zog Alexander weiter nach Ägypten, das bis dahin zum Perserreich gehört hatte. Im Jahr dreihunderteinunddreißig vor Christus gründete er am Mittelmeer, nahe dem westlichen Nildelta, die Stadt Alexandria. Ihr Name erinnert noch heute an ihren Gründer.",
+      "x": 0,
+      "y": 47.485,
+      "width": 49.8,
+      "height": 23.877
+    },
+    {
+      "id": "gaugamela",
+      "label": "Das Perserreich",
+      "text": "Im Jahr dreihunderteinunddreißig vor Christus standen Alexander und Dareios einander bei Gaugamela erneut gegenüber. Nach seinem Sieg zog Alexander in Babylon ein. Später erreichte sein Heer auch Persepolis. Die großen Paläste dort hatten die persischen Könige für ihren Hof errichten lassen.",
+      "x": 50.2,
+      "y": 47.485,
+      "width": 49.8,
+      "height": 23.877
+    },
+    {
+      "id": "zentralasien",
+      "label": "Durch Zentralasien",
+      "text": "In Baktrien und Sogdien führte der Weg durch Flusstäler und hohe Gebirge. Dort leisteten die Bewohner Alexanders Heer an vielen Orten Widerstand. Selbst nachdem die großen persischen Königsstädte gefallen waren, dauerte der Krieg um die Herrschaft in Zentralasien noch Jahre.",
+      "x": 0,
+      "y": 71.63,
+      "width": 49.8,
+      "height": 28.37
+    },
+    {
+      "id": "punjab",
+      "label": "Die Grenze im Osten",
+      "text": "Im Punjab besiegte Alexander im Jahr dreihundertsechsundzwanzig vor Christus den König Poros am Fluss Hydaspes. An einem anderen Fluss, dem Hyphasis, wollten seine erschöpften Soldaten nicht mehr weiter nach Osten ziehen. Alexander gab nach. Sein Heer kehrte um und zog später den Indus hinab.",
+      "x": 50.2,
+      "y": 71.63,
+      "width": 49.8,
+      "height": 28.37
+    }
+  ]
+}

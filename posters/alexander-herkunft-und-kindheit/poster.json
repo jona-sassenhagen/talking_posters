@@ -1,0 +1,73 @@
+{
+  "id": "alexander-herkunft-und-kindheit",
+  "title": "Alexander der Große I – Ein Prinz in Makedonien",
+  "prompt": "Hintergrund, Herkunft und Kindheit Alexanders des Großen",
+  "image": "/poster-assets/alexander-herkunft-und-kindheit/poster.png",
+  "createdAt": "2026-12-13T10:36:20Z",
+  "language": "de-DE",
+  "sections": [
+    {
+      "id": "ueberblick",
+      "label": "Ein Prinz in Makedonien",
+      "text": "Lange bevor Alexander als Eroberer bekannt wurde, war er ein Prinz am makedonischen Hof. Dort lernte er reiten und jagen, begegnete einem berühmten Philosophen und sah, wie sein Vater Makedonien zur stärksten Macht in Griechenland machte.",
+      "x": 0,
+      "y": 0,
+      "width": 100,
+      "height": 25.017
+    },
+    {
+      "id": "das-koenigreich",
+      "label": "Das Königreich",
+      "text": "Makedonien lag nördlich von Stadtstaaten wie Athen und Theben. Als Alexander zur Welt kam, war sein Vater Philipp der Zweite dort König. Philipp baute ein schlagkräftiges Heer auf und gewann so auch weit über die Grenzen seines Königreichs hinaus Einfluss.",
+      "x": 0,
+      "y": 25.285,
+      "width": 49.8,
+      "height": 22.334
+    },
+    {
+      "id": "pella",
+      "label": "Geboren in Pella",
+      "text": "Im Jahr dreihundertsechsundfünfzig vor Christus wurde Alexander in Pella geboren, der Hauptstadt Makedoniens. Seine Mutter hieß Olympias. Sie stammte aus dem Königshaus von Epirus, einer Region westlich von Makedonien. Alexander war also durch beide Eltern mit einer Königsfamilie verbunden.",
+      "x": 50.2,
+      "y": 25.285,
+      "width": 49.8,
+      "height": 22.334
+    },
+    {
+      "id": "leben-am-hof",
+      "label": "Lernen am Hof",
+      "text": "Ein Teil der Ausbildung fand draußen statt. Am Hof übte ein junger Prinz das Reiten und ging mit seinen Gefährten auf die Jagd. Die Jungen, mit denen Alexander aufwuchs, konnten später als Erwachsene wichtige Aufgaben an seiner Seite übernehmen.",
+      "x": 0,
+      "y": 47.887,
+      "width": 49.8,
+      "height": 24.346
+    },
+    {
+      "id": "aristoteles",
+      "label": "Aristoteles",
+      "text": "Als Jugendlicher hatte Alexander einen besonderen Lehrer. In Mieza unterrichtete ihn Aristoteles, einer der bekanntesten Philosophen Griechenlands. Zur Ausbildung des künftigen Königs gehörten also auch Gespräche, bei denen er zuhören, fragen und nachdenken musste.",
+      "x": 50.2,
+      "y": 47.887,
+      "width": 49.8,
+      "height": 24.346
+    },
+    {
+      "id": "chaironeia",
+      "label": "Chaironeia",
+      "text": "Im Jahr dreihundertachtunddreißig vor Christus zog der etwa achtzehnjährige Alexander mit seinem Vater in die Schlacht bei Chaironeia. Dort besiegte ihr Heer ein Bündnis, zu dem Athen und Theben gehörten. Nach diesem Sieg konnte Philipp die Politik vieler griechischer Städte bestimmen.",
+      "x": 0,
+      "y": 72.502,
+      "width": 49.8,
+      "height": 27.498
+    },
+    {
+      "id": "thronfolge",
+      "label": "König mit zwanzig",
+      "text": "Als Philipp der Zweite im Jahr dreihundertsechsunddreißig vor Christus ermordet wurde, war Alexander zwanzig Jahre alt. Er übernahm den Thron von Makedonien. Von seinem Vater erbte er ein starkes Heer und den Plan, gegen das Perserreich zu ziehen.",
+      "x": 50.2,
+      "y": 72.502,
+      "width": 49.8,
+      "height": 27.498
+    }
+  ]
+}

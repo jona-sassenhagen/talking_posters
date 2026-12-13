@@ -1,0 +1,73 @@
+{
+  "id": "alexander-tod-und-nachfolger",
+  "title": "Alexander der Große III – Tod und Nachfolger",
+  "prompt": "Der Tod Alexanders des Großen und seine Nachfolger",
+  "image": "/poster-assets/alexander-tod-und-nachfolger/poster.png",
+  "createdAt": "2026-12-13T10:36:20Z",
+  "language": "de-DE",
+  "sections": [
+    {
+      "id": "ueberblick",
+      "label": "Tod und Nachfolger",
+      "text": "Alexander starb in Babylon und hinterließ ein Reich, das von Makedonien bis zum Indus reichte. Wer konnte so viele Länder zusammenhalten? Zunächst trugen zwei Verwandte den Königstitel. Doch um die tatsächliche Macht stritten Männer, die zuvor gemeinsam in Alexanders Heer gedient hatten.",
+      "x": 0,
+      "y": 0,
+      "width": 100,
+      "height": 22.133
+    },
+    {
+      "id": "babylon",
+      "label": "Babylon, 323 v. Chr.",
+      "text": "Im Jahr dreihundertdreiundzwanzig vor Christus wurde Alexander in Babylon krank. Er starb mit zweiunddreißig Jahren, kurz vor seinem nächsten Geburtstag. Antike Autoren berichten von seinen letzten Tagen. Ihre Berichte reichen aber nicht aus, um die Todesursache heute sicher zu bestimmen.",
+      "x": 0,
+      "y": 22.401,
+      "width": 49.8,
+      "height": 25.956
+    },
+    {
+      "id": "zwei-koenige",
+      "label": "Zwei Könige",
+      "text": "Nach Alexanders Tod rief das Heer seinen Halbbruder Philipp den Dritten zum König aus. Wenig später bekam Alexanders Frau Roxane einen Sohn. Auch das Kind wurde als König anerkannt und erhielt den Namen Alexander der Vierte. Für die beiden Könige führten andere die Regierung.",
+      "x": 50.2,
+      "y": 22.401,
+      "width": 49.8,
+      "height": 25.956
+    },
+    {
+      "id": "diadochen",
+      "label": "Die Diadochen",
+      "text": "Das griechische Wort Diadochen bedeutet Nachfolger. So nennt man Alexanders Feldherren, die nach seinem Tod um die Herrschaft kämpften. Ihre Bündnisse wechselten, und die Kriege zogen sich über Jahrzehnte hin. Aus Provinzen eines gemeinsamen Reiches wurden schließlich selbstständige Königreiche.",
+      "x": 0,
+      "y": 48.625,
+      "width": 49.8,
+      "height": 23.743
+    },
+    {
+      "id": "aegypten",
+      "label": "Ägypten",
+      "text": "Ptolemaios bekam Ägypten zunächst als Statthalter. Später nahm er selbst den Königstitel an. Von der Hafenstadt Alexandria aus herrschten er und seine Nachkommen über Ägypten. Nach dem Gründer ihrer Dynastie nennt man sie die Ptolemäer.",
+      "x": 50.2,
+      "y": 48.625,
+      "width": 49.8,
+      "height": 23.743
+    },
+    {
+      "id": "seleukiden",
+      "label": "Das Seleukidenreich",
+      "text": "Für Seleukos wurde Babylonien zum Ausgangspunkt seiner Macht. Von dort aus errichtete er ein Königreich, das zeitweise bis weit nach Zentralasien reichte. Seine Nachkommen hießen Seleukiden. Deshalb sprechen wir heute vom Seleukidenreich.",
+      "x": 0,
+      "y": 72.636,
+      "width": 49.8,
+      "height": 27.364
+    },
+    {
+      "id": "makedonien",
+      "label": "Makedonien",
+      "text": "Auch in Alexanders Heimat wechselte die Herrschaft mehrfach. Erst Jahrzehnte nach seinem Tod konnte sich dort Antigonos Gonatas, ein Enkel des Feldherrn Antigonos, dauerhaft durchsetzen. Seine Familie, die Antigoniden, herrschte nun über Makedonien. Alexanders großes Reich blieb geteilt.",
+      "x": 50.2,
+      "y": 72.636,
+      "width": 49.8,
+      "height": 27.364
+    }
+  ]
+}
